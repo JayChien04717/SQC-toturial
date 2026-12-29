@@ -1,43 +1,43 @@
-# Paper Discussion | [Title]
+# Paper Discussion | [論文標題]
 
-## Paper details
+## 基本資訊
 
-- Authors / year / DOI / public link: [To be filled in]
-- Scope: chapters, pages, and figures [To be filled in]
-- Discussion leader / date / estimated time: [To be filled in]
+- Authors / year / DOI / 公開連結：[待填]
+- 討論範圍：章節、頁碼與圖表編號 [待填]
+- 導讀人 / 日期 / 預估時間：[待填]
 
-## Research question and main conclusion
+## 研究問題與主要結論
 
-[Describe the problem in your own words. Distinguish the authors' demonstrated results from your interpretation.]
+[用自己的話描述這篇論文想解決的問題。請區分「作者實際證明了什麼」與「你自己的解讀」。]
 
-## Background and device
+## 背景與元件架構
 
-[Explain the circuit, the role of each element, and the motivation for the design. Cite the source of each figure.]
+[說明電路結構、各元件的角色以及設計動機；每張引用圖表請標明來源。]
 
-## Core model
+## 核心模型
 
-[State the Hamiltonian or circuit equations. Define symbols, units, basis, approximations, and validity range.]
+[寫出 Hamiltonian 或電路方程式，定義符號、單位、basis、approximations 與適用範圍（validity range）。]
 
 | Parameter | Value / unit | Source page | Simulation / experiment / assumption |
 |---|---|---|---|
-| EC/h | To be filled in | To be filled in | To be filled in |
-| Frequency / coupling | To be filled in | To be filled in | To be filled in |
+| $E_C/h$ | 待填 | 待填 | 待填 |
+| Frequency / coupling | 待填 | 待填 | 待填 |
 
-## Key figures
+## 關鍵圖表
 
-[Explain the axes, control variables, trends, and conclusions supported by each selected figure.]
+[說明每張選定圖表的座標軸、控制變數、趨勢，以及它支持的結論。]
 
-## Connections to the exercises
+## 與教材練習的連結
 
-- Metal: [How does geometry affect capacitance, modes, or linewidth?]
-- QuTiP: [How does the model produce a spectrum, ZZ, or pulse response?]
+- `Qiskit Metal`（M1–M4）：[幾何結構如何影響 capacitance、eigenmodes 或 linewidth？]
+- `QuTiP` / `scqubits`（Q1–Q4）：[這個模型如何產生 spectrum、ZZ 或 pulse response？]
 
-## Discussion questions
+## 討論問題
 
-1. Which approximation is most likely to affect the conclusion?
-2. If a parameter changes by 10%, which figure should change, and why?
-3. Which observable could distinguish two competing models?
+1. 哪一個 approximation 最有可能影響論文結論？
+2. 如果某個關鍵參數改變 10%，哪張圖會跟著改變？為什麼？
+3. 哪一個 observable 可以用來區分兩種互相競爭的模型？
 
-## Limitations and open questions
+## 限制與待釐清問題
 
-[Identify missing parameters, data, boundary conditions, and conclusions that cannot yet be drawn.]
+[列出缺少的參數、資料、boundary conditions，以及目前還無法下定論的地方。]

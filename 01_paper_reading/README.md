@@ -11,12 +11,12 @@
 用這篇 review 回答關於 superconducting qubit 的三個核心問題。[閱讀 Engineer's Guide (PDF)](1904.06560v5.pdf)
 
 - **什麼是 qubit？** 讀 `§II.A`，了解 Josephson nonlinearity 如何造成不等間距的能階，使我們能獨立操控最低兩個狀態；略讀 `§II.B.2`，比較 transmon 與 fluxonium 電路的差異。
-- **我們要量什麼？** 辨識用於 selective control 的 transition frequency 與 anharmonicity、用於 pulse calibration 的 drive strength，以及限制實驗的 relaxation 與 coherence times。讀 `§III.B` 與 `Fig. 5`，釐清 energy relaxation $T_1$、Ramsey decay 與 echo decay 的差別。
+- **我們要量什麼？** 辨識用於 selective control 的 transition frequency 與 anharmonicity、用於 pulse calibration 的 drive strength，以及限制實驗的 relaxation 與 coherence times。讀 `§III.B` 與 `Fig. 5`，釐清 energy relaxation $T_1$ 、Ramsey decay 與 echo decay 的差別。
 - **我們怎麼量？** 讀 `§IV.D` 的 microwave control 與 `§§V.A–B` 的 dispersive readout。跟著 `Fig. 13` 看 pulse envelope 如何驅動 qubit，再看 `Figs. 19` 與 `22` 了解 resonator 響應如何對應到量測到的 I/Q 訊號。
 
 ### 2. Long Bao Nguyen, *Toward the Fluxonium Quantum Processor*
 
-先從 `§6.5.2` 與 `Figs. 6.27–6.30` 開始。每個例子都把 pulse sequence 和量測資料配在一起看：注意哪個 pulse 製備狀態、掃描哪個變數、fitting 萃取出什麼物理量。例如在 `Fig. 6.27` 中，Rabi scan 改變 qubit pulse width 並量測 readout phase；接下來三張圖則分別展現 Ramsey fringes、$T_1$ relaxation 與 echo 如何提供不同資訊。[閱讀 Long 的論文 (PDF)](LongNguyen_thesis_final.pdf)
+先從 `§6.5.2` 與 `Figs. 6.27–6.30` 開始。每個例子都把 pulse sequence 和量測資料配在一起看：注意哪個 pulse 製備狀態、掃描哪個變數、fitting 萃取出什麼物理量。例如在 `Fig. 6.27` 中，Rabi scan 改變 qubit pulse width 並量測 readout phase；接下來三張圖則分別展現 Ramsey fringes、 $T_1$ relaxation 與 echo 如何提供不同資訊。[閱讀 Long 的論文 (PDF)](LongNguyen_thesis_final.pdf)
 
 接著用 `Fig. 6.25` 對照 two-tone spectrum（之後 `Q2` 模擬練習會用到），並看 `§5.3` 了解 microwave control 與 readout 硬體架構。想銜接 two-qubit gate，可略讀 `§6.4.5` 與 `Fig. 6.20`（microwave-activated CZ 實驗中的 driven transitions）。
 

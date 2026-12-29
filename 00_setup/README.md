@@ -43,7 +43,7 @@
 2. 完成一個 `Qiskit Metal` 官方入門範例，指出其中一個 component、一個 pin 與一個幾何參數。
 3. 完成一個 `QuTiP` 官方基礎範例，說明 state、operator 與 expectation value 的差別。
 4. 確認實驗室是否有 `Q3D` / `HFSS` license；若沒有，詢問指導者要改用哪套 solver，或先從數值模擬（`03_numerical_simulation`）開始。
-5. 讀完 [Units, Notation, and Formulas](units.md)，找出兩個最容易出錯的單位轉換（例如 $H/h$ vs. $H/\hbar$、$\Delta f$ vs. $\kappa$）。
+5. 讀完 [Units, Notation, and Formulas](units.md)，找出兩個最容易出錯的單位轉換（例如 $H/h$ vs. $H/\hbar$ 、 $\Delta f$ vs. $\kappa$ ）。
 6. 確認 [01_paper_reading](../01_paper_reading/README.md) 中的三份 PDF 都能正常開啟。
 
 **交付與討論重點**：用自己的話說明每個入門範例在做什麼，以及你是怎麼確認環境與計算結果有正確跑起來的。

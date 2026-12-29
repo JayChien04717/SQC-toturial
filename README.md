@@ -9,7 +9,7 @@
 | Track | 主題 | 入口 |
 |---|---|---|
 | Paper reading | 研究問題、物理模型、關鍵圖表與討論（內容由指導者安排） | [Paper reading](01_paper_reading/README.md) |
-| Chip design | 單一 `TransmonCross` 系統：$E_C/h = 250\text{ MHz}$、$f_{01} = 4\text{ GHz}$、$f_r = 6\text{ GHz}$、loaded linewidth $\Delta f = 2\text{ MHz}$ | [Chip design](02_chip_design/README.md) |
+| Chip design | 單一 `TransmonCross` 系統： $E_C/h = 250\text{ MHz}$ 、 $f_{01} = 4\text{ GHz}$ 、 $f_r = 6\text{ GHz}$ 、loaded linewidth $\Delta f = 2\text{ MHz}$ | [Chip design](02_chip_design/README.md) |
 | Numerical simulation | transmon 與 fluxonium spectrum、charge / phase matrix elements、static ZZ 與 time-domain pulse | [Numerical simulation](03_numerical_simulation/README.md) |
 | Qubit measurement | FPGA pulse control、readout acquisition 與實驗室腳本（暫維持原英文版） | [QICK](04_qick/README.md) |
 
@@ -27,7 +27,7 @@
 |---|---|---|
 | 1 | Paper reading 與先備知識 | 研究問題、符號慣例與模型假設 |
 | 2 | `Qiskit Metal` layout（M1） | components、尺寸、pins 與 routing |
-| 3 | Capacitance 與 $E_C$（M2） | nodes、boundary conditions 與收斂性 |
+| 3 | Capacitance 與 $E_C$ （M2） | nodes、boundary conditions 與收斂性 |
 | 4 | Eigenmodes（M3） | 場分佈、mode 辨識與頻率調整 |
 | 5 | $S_{21}$ 與 linewidth（M4） | 複數資料、fitting 與誤差來源 |
 | 6 | Transmon / Fluxonium spectrum 與 ZZ（Q1–Q3） | flux sweep、matrix elements 與 conditional shift |
